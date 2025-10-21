@@ -1,0 +1,20 @@
+BEGIN
+
+    // Declare and initialize personal information variables
+    SET firstName TO "Megan"
+    SET lastName TO "Carroll"
+    SET streetAddress1 TO "2105 S Newport Street"
+    SET streetAddress2 TO "Unit 315"
+    SET city TO "Denver"
+    SET zipCode TO "80224$"
+
+    // Display personal information
+    DISPLAY "Personal Information:"
+    DISPLAY "First Name: " + firstName
+    DISPLAY "Last Name: " + lastName
+    DISPLAY "Street Address Line 1: " + streetAddress1
+    DISPLAY "Street Address Line 2: " + streetAddress2
+    DISPLAY "City: " + city
+    DISPLAY "Zip Code: " + zipCode
+
+END
